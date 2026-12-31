@@ -1,51 +1,60 @@
-# AI 前沿雷达 · 2026-12-30
+# AI 前沿雷达 · 2026-12-31
 
-> 扫描 **1793** 条 → 入选 **27** 条 ｜ 关注名单命中 **11** 位研究者 ｜ 生成于 2026-12-30 03:19 UTC
+> 扫描 **1832** 条 → 入选 **28** 条 ｜ 关注名单命中 **9** 位研究者 ｜ 生成于 2026-12-31 03:31 UTC
 
-**今日分布**：🧠 大模型 / LLM (5) ｜ 🤖 智能体 / Agent (2) ｜ 🧰 Harness / 基建与评测 (3) ｜ 👁️ 计算机视觉 / CV (5) ｜ 🎨 多模态 / VLM (4) ｜ 🦾 VLA / 视觉-语言-动作 (2) ｜ 🌍 世界模型 / World Models (1) ｜ 🎯 强化学习 / 持续学习 (5)
+**今日分布**：🧠 大模型 / LLM (5) ｜ 🤖 智能体 / Agent (8) ｜ 🧰 Harness / 基建与评测 (3) ｜ 👁️ 计算机视觉 / CV (5) ｜ 🎨 多模态 / VLM (3) ｜ 🦾 VLA / 视觉-语言-动作 (1) ｜ 🌍 世界模型 / World Models (1) ｜ 🎯 强化学习 / 持续学习 (2)
 
 
 ## ⭐ 今日必读
 
-1. **[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308)**
-   Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduc…
-   <sub>👤 **Yuke Zhu · UT Austin / NVIDIA / Linxi Fan · NVIDIA GEAR / Song Han · MIT / NVIDIA** | arXiv · 今天</sub>
-
-2. **[ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397)**
-   Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained bas…
-   <sub>👤 **Song Han · MIT / NVIDIA** | 🔥 10 | arXiv · 昨天</sub>
-
-3. **[SLA-UCB: Retargetable LLM Routing Under Request-Level Outcome Constraints](https://arxiv.org/abs/2612.43348)**
-   Production LLM routers must satisfy service-level objectives that shift across tenants and incidents, including floors on quality, safety, or reliability and ceilings on cost or l…
-   <sub>👤 **Shunyu Yao · Anthropic** | arXiv · 2 天前</sub>
-
-4. **[Easier to Read, Easier to Draw: Selectively Shaping Generative Latent Space with Vision-Language Supervision](https://arxiv.org/abs/2612.44530)**
-   The latent space of a VAE is crucial for diffusion model convergence. Existing methods seek to facilitate downstream diffusion training by enhancing latent semantics, but fail to…
-   <sub>👤 **Jie Tang · Tsinghua / Zhipu** | arXiv · 昨天</sub>
-
-5. **[Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation](https://arxiv.org/abs/2612.45446)**
-   Diffusion Transformers are the foundation of video generation, yet their inference efficiency is bottlenecked by quadratic attention over long sequences. Attention sparsification…
-   <sub>👤 **Song Han · MIT / NVIDIA** | arXiv · 昨天</sub>
-
-6. **[Extra Dimensions, Simpler Flows: Accelerating Flow Matching Training with Pretrained Visual Representations](https://arxiv.org/abs/2612.46178)**
-   It is an effective strategy to accelerate the training of diffusion and flow-based generative models by jointly modeling image latent features and semantic representations extract…
-   <sub>👤 **Ping Luo · HKU** | arXiv · 今天</sub>
-
-7. **[Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation](https://arxiv.org/abs/2612.46155)**
-   Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image content. We build a roadmap for improving their accuracy and efficienc…
-   <sub>👤 **Song Han · MIT / NVIDIA** | arXiv · 今天</sub>
-
-8. **[From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models](https://arxiv.org/abs/2612.45950)**
-   World-action models couple visual prediction and action generation through mixed video-action attention. We study two design choices governing this interaction: visual-token visib…
-   <sub>👤 **He Wang · Peking University** | arXiv · 今天</sub>
-
-9. **[From Pixels to Sounds -- Towards Native Omni-Modal Understanding](https://arxiv.org/abs/2612.46057)**
-   Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders,…
-   <sub>👤 **Ziwei Liu · NTU** | arXiv · 今天</sub>
-
-10. **[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://arxiv.org/abs/2612.45408)**
+1. **[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://arxiv.org/abs/2612.45408)**
    Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across i…
-   <sub>👤 **Yu Qiao · Shanghai AI Lab** | 🔥 1 | arXiv · 昨天</sub>
+   <sub>👤 **Yu Qiao · Shanghai AI Lab** | 🔥 206 | arXiv · 2 天前</sub>
+
+2. **[The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation](https://arxiv.org/abs/2612.46713)**
+   Large language models predict the next token from vocabularies exceeding \(10^5\) tokens, suggesting an extremely high-dimensional output space. Yet it remains unclear whether the…
+   <sub>👤 **Jurgen Schmidhuber · KAUST / IDSIA** | arXiv · 昨天</sub>
+
+3. **[PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation](https://arxiv.org/abs/2612.46997)**
+   Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to…
+   <sub>👤 **Ting Chen · Google DeepMind** | 🔥 8 | HF Papers · 2 天前</sub>
+
+4. **[Humanize 2: Flows as Programs for Large-Scale Agentic Work](https://arxiv.org/abs/2612.47497)**
+   As coding agents write and verify code, programmers shift from coding implementations line by line to programming the outer flow that coordinates agents, sessions, and environment…
+   <sub>👤 **Song Han · MIT / NVIDIA** | arXiv · 8 天前</sub>
+
+5. **[ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953)**
+   World-action models (WAMs) couple future world prediction with action generation to ground physical control, yet policies fine-tuned on clean demonstrations degrade sharply under…
+   <sub>👤 **Zhiyuan Liu · Tsinghua** | arXiv · 昨天</sub>
+
+6. **[Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts](https://arxiv.org/abs/2612.47265)**
+   Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First,…
+   <sub>👤 **Jurgen Schmidhuber · KAUST / IDSIA** | arXiv · 昨天</sub>
+
+7. **[Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference](https://arxiv.org/abs/2612.46814)**
+   Inferring evolutionary relationships from photographs requires more than visual similarity. Visual foundation models provide rich continuous features, but these representations ar…
+   <sub>👤 **Yang Song** | arXiv · 昨天</sub>
+
+8. **[When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion](https://arxiv.org/abs/2612.47901)**
+   RGB-LiDAR systems estimate dense metric depth by combining image structure with sparse range, but their structural guidance degrades under low light, motion blur, and saturation.…
+   <sub>👤 **Xinlei Chen · Meta FAIR** | arXiv · 今天</sub>
+
+9. **[BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing](https://arxiv.org/abs/2612.47797)**
+   Browser agents re-read tens of thousands of tokens of serialized DOM at every step, yet only a small fraction of that context influences the next action. Sparse attention can skip…
+   <sub>👤 **Beidi Chen · CMU** | arXiv · 今天</sub>
+
+10. **[A Field-Validated Framework Integrating Digital Twins and Augmented Reality for Pedestrian Blind-Spot Safety Assistance](https://arxiv.org/abs/2612.46748)**
+   At a blind intersection, pedestrians need warnings that locate hidden vehicles and track them as roadside coverage changes. This paper presents a hierarchical digital-twin (DT) fr…
+   <sub>👤 **Tao Yu · HKU** | arXiv · 昨天</sub>
+
+
+## 🕰️ 迟到的热度
+
+*旧内容，但最近热度明显上涨 —— 之前可能被你错过。*
+
+- **[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://arxiv.org/abs/2612.45408)**
+  Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across i…
+  <sub>👤 **Yu Qiao · Shanghai AI Lab** | 🔥 206 | arXiv · 2 天前</sub>
 
 
 ---
@@ -53,103 +62,119 @@
 
 ## 🧠 大模型 / LLM
 
-- **[ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397)**
-  Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained bas…
-  <sub>👤 **Song Han · MIT / NVIDIA** | 🔥 10 | arXiv · 昨天</sub>
+- **[The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation](https://arxiv.org/abs/2612.46713)**
+  Large language models predict the next token from vocabularies exceeding \(10^5\) tokens, suggesting an extremely high-dimensional output space. Yet it remains unclear whether the…
+  <sub>👤 **Jurgen Schmidhuber · KAUST / IDSIA** | arXiv · 昨天</sub>
 
-- **[CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation](https://arxiv.org/abs/2612.45905)**
-  Scientific ideation sets the direction of a research project and is the starting point of automated research systems. Existing methods either wrap the model in workflows that imit…
-  <sub>👤 **Jie Tang · Tsinghua / Zhipu** | arXiv · 今天</sub>
+- **[Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference](https://arxiv.org/abs/2612.46814)**
+  Inferring evolutionary relationships from photographs requires more than visual similarity. Visual foundation models provide rich continuous features, but these representations ar…
+  <sub>👤 **Yang Song** | arXiv · 昨天</sub>
 
-- **[Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation](https://arxiv.org/abs/2612.46268)**
-  Large Reasoning Models trained with reinforcement learning and long Chain-of-Thought supervision perform well on mathematics, formal logic, programming, and scientific tasks, but…
-  <sub>💡 想法型 | arXiv · 今天</sub>
+- **[When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion](https://arxiv.org/abs/2612.47901)**
+  RGB-LiDAR systems estimate dense metric depth by combining image structure with sparse range, but their structural guidance degrades under low light, motion blur, and saturation.…
+  <sub>👤 **Xinlei Chen · Meta FAIR** | arXiv · 今天</sub>
 
-- **[Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices](https://arxiv.org/abs/2612.40754)**
-  Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split…
-  <sub>🔥 4 | HF Papers · 6 天前</sub>
+- **[MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943)**
+  The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explor…
+  <sub>🔥 13 | HF Papers · 2 天前</sub>
 
-- **[Learning Transferable Interaction Capabilities in Omni-modal LLMs](https://arxiv.org/abs/2612.31986)**
-  Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do n…
-  <sub>🔥 14 | HF Papers · 11 天前</sub>
+- **[Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences](https://arxiv.org/abs/2612.32646)**
+  Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Y…
+  <sub>🔥 15 | 💡 towards | HF Papers · 12 天前</sub>
 
 
 ## 🤖 智能体 / Agent
 
-- **[Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](https://arxiv.org/abs/2612.42483)**
-  Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Tea…
-  <sub>🔥 8 | 💡 想法型 | HF Papers · 4 天前</sub>
+- **[Humanize 2: Flows as Programs for Large-Scale Agentic Work](https://arxiv.org/abs/2612.47497)**
+  As coding agents write and verify code, programmers shift from coding implementations line by line to programming the outer flow that coordinates agents, sessions, and environment…
+  <sub>👤 **Song Han · MIT / NVIDIA** | arXiv · 8 天前</sub>
 
-- **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](https://arxiv.org/abs/2612.41890)**
-  We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain wi…
-  <sub>🔥 11 | HF Papers · 5 天前</sub>
+- **[Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts](https://arxiv.org/abs/2612.47265)**
+  Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First,…
+  <sub>👤 **Jurgen Schmidhuber · KAUST / IDSIA** | arXiv · 昨天</sub>
+
+- **[HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services](https://arxiv.org/abs/2612.43893)**
+  We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and i…
+  <sub>🔥 36 | HF Papers · 2 天前</sub>
+
+- **[When Agents Can Rewrite Model Weights](https://arxiv.org/abs/2612.44245)**
+  Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetitio…
+  <sub>🔥 89 | HF Papers · 3 天前</sub>
+
+- **[Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System](https://arxiv.org/abs/2612.47318)**
+  Multi-agent systems are a powerful paradigm for tackling complex tasks by coordinating specialized large language model (LLM) agents that reason independently toward shared goals.…
+  <sub>arXiv · 3 天前</sub>
+
+- **[Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving](https://arxiv.org/abs/2612.46239)**
+  Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache h…
+  <sub>🔥 10 | HF Papers · 2 天前</sub>
+
+- **[Automating Planning Research with AI Agents](https://arxiv.org/abs/2612.48240)**
+  Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LLMs) have helped planning mostly by generating plans directly or writin…
+  <sub>arXiv · 今天</sub>
+
+- **[Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation](https://arxiv.org/abs/2612.44940)**
+  Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images…
+  <sub>🔥 15 | HF Papers · 3 天前</sub>
 
 
 ## 🧰 Harness / 基建与评测
 
-- **[SLA-UCB: Retargetable LLM Routing Under Request-Level Outcome Constraints](https://arxiv.org/abs/2612.43348)**
-  Production LLM routers must satisfy service-level objectives that shift across tenants and incidents, including floors on quality, safety, or reliability and ceilings on cost or l…
-  <sub>👤 **Shunyu Yao · Anthropic** | arXiv · 2 天前</sub>
+- **[BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing](https://arxiv.org/abs/2612.47797)**
+  Browser agents re-read tens of thousands of tokens of serialized DOM at every step, yet only a small fraction of that context influences the next action. Sparse attention can skip…
+  <sub>👤 **Beidi Chen · CMU** | arXiv · 今天</sub>
 
-- **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721)**
-  We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B acti…
-  <sub>🔥 66 | HF Papers · 2 天前</sub>
+- **[A Field-Validated Framework Integrating Digital Twins and Augmented Reality for Pedestrian Blind-Spot Safety Assistance](https://arxiv.org/abs/2612.46748)**
+  At a blind intersection, pedestrians need warnings that locate hidden vehicles and track them as roadside coverage changes. This paper presents a hierarchical digital-twin (DT) fr…
+  <sub>👤 **Tao Yu · HKU** | arXiv · 昨天</sub>
 
-- **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)**
-  Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-act…
-  <sub>🔥 1 | arXiv · 昨天</sub>
+- **[MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](https://arxiv.org/abs/2612.45578)**
+  Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and…
+  <sub>🔥 2 | HF Papers · 3 天前</sub>
 
 
 ## 👁️ 计算机视觉 / CV
 
-- **[Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation](https://arxiv.org/abs/2612.45446)**
-  Diffusion Transformers are the foundation of video generation, yet their inference efficiency is bottlenecked by quadratic attention over long sequences. Attention sparsification…
-  <sub>👤 **Song Han · MIT / NVIDIA** | arXiv · 昨天</sub>
+- **[PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation](https://arxiv.org/abs/2612.46997)**
+  Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to…
+  <sub>👤 **Ting Chen · Google DeepMind** | 🔥 8 | HF Papers · 2 天前</sub>
 
-- **[Extra Dimensions, Simpler Flows: Accelerating Flow Matching Training with Pretrained Visual Representations](https://arxiv.org/abs/2612.46178)**
-  It is an effective strategy to accelerate the training of diffusion and flow-based generative models by jointly modeling image latent features and semantic representations extract…
-  <sub>👤 **Ping Luo · HKU** | arXiv · 今天</sub>
+- **[ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953)**
+  World-action models (WAMs) couple future world prediction with action generation to ground physical control, yet policies fine-tuned on clean demonstrations degrade sharply under…
+  <sub>👤 **Zhiyuan Liu · Tsinghua** | arXiv · 昨天</sub>
 
-- **[Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation](https://arxiv.org/abs/2612.46155)**
-  Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image content. We build a roadmap for improving their accuracy and efficienc…
-  <sub>👤 **Song Han · MIT / NVIDIA** | arXiv · 今天</sub>
+- **[PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147)**
+  Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from dif…
+  <sub>🔥 21 | HF Papers · 2 天前</sub>
 
-- **[Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference](https://arxiv.org/abs/2612.45136)**
-  Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human pref…
-  <sub>🔥 18 | HF Papers · 2 天前</sub>
+- **[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://arxiv.org/abs/2612.45409)**
+  Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-…
+  <sub>🔥 98 | HF Papers · 3 天前</sub>
 
-- **[TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://arxiv.org/abs/2612.42213)**
-  World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraW…
-  <sub>🔥 27 | HF Papers · 5 天前</sub>
+- **[CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis](https://arxiv.org/abs/2612.45348)**
+  In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follow…
+  <sub>🔥 23 | HF Papers · 3 天前</sub>
 
 
 ## 🎨 多模态 / VLM
 
-- **[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308)**
-  Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduc…
-  <sub>👤 **Yuke Zhu · UT Austin / NVIDIA / Linxi Fan · NVIDIA GEAR / Song Han · MIT / NVIDIA** | arXiv · 今天</sub>
+- **[Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722)**
+  Fine-tuning a vision-language model (VLM) into a vision-language-action model (VLA) for robot control often costs the model its language output. Three descendants of PaliGemma sho…
+  <sub>💡 想法型 | arXiv · 今天</sub>
 
-- **[Easier to Read, Easier to Draw: Selectively Shaping Generative Latent Space with Vision-Language Supervision](https://arxiv.org/abs/2612.44530)**
-  The latent space of a VAE is crucial for diffusion model convergence. Existing methods seek to facilitate downstream diffusion training by enhancing latent semantics, but fail to…
-  <sub>👤 **Jie Tang · Tsinghua / Zhipu** | arXiv · 昨天</sub>
+- **[PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models](https://arxiv.org/abs/2612.47191)**
+  Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitati…
+  <sub>🔥 13 | HF Papers · 2 天前</sub>
 
-- **[From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models](https://arxiv.org/abs/2612.45950)**
-  World-action models couple visual prediction and action generation through mixed video-action attention. We study two design choices governing this interaction: visual-token visib…
-  <sub>👤 **He Wang · Peking University** | arXiv · 今天</sub>
-
-- **[From Pixels to Sounds -- Towards Native Omni-Modal Understanding](https://arxiv.org/abs/2612.46057)**
-  Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders,…
-  <sub>👤 **Ziwei Liu · NTU** | arXiv · 今天</sub>
+- **[DesignX: Coding and Generation for Recommendation-Based Visual Design](https://arxiv.org/abs/2612.43775)**
+  Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster…
+  <sub>🔥 26 | HF Papers · 4 天前</sub>
 
 
 ## 🦾 VLA / 视觉-语言-动作
 
-- **[Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281)**
-  Agents are rapidly acquiring capabilities towards embodied, real-world tasks where they must act in real-time, leveraging past experience towards use in unfamiliar environments. V…
-  <sub>👤 **Karthik Narasimhan · Princeton / Sierra** | arXiv · 2 天前</sub>
-
-- **[BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224)**
-  High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, effici…
+- **[RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917)**
+  Deploying general-purpose service robots in everyday environments requires solving diverse, long-horizon tasks reliably with practical amounts of demonstration data. Monolithic en…
   <sub>arXiv · 今天</sub>
 
 
@@ -157,29 +182,17 @@
 
 - **[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://arxiv.org/abs/2612.45408)**
   Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across i…
-  <sub>👤 **Yu Qiao · Shanghai AI Lab** | 🔥 1 | arXiv · 昨天</sub>
+  <sub>👤 **Yu Qiao · Shanghai AI Lab** | 🔥 206 | arXiv · 2 天前</sub>
 
 
 ## 🎯 强化学习 / 持续学习
 
-- **[DAP-R2: Autoregressive Driving Policies via Reinforcement Learning and Test-Time Reflection](https://arxiv.org/abs/2612.43249)**
-  Autoregressive modeling has emerged as a scalable paradigm for autonomous driving planning; however, supervised token prediction alone induces a misalignment between open-loop imi…
-  <sub>👤 **Hang Zhao · Tsinghua** | arXiv · 2 天前</sub>
+- **[Flow Map Credit Assignment for Diffusion Reinforcement Learning](https://arxiv.org/abs/2612.48168)**
+  Online reinforcement learning aligns diffusion and flow models to terminal rewards, but accurate step-level credit assignment remains noisy and costly. We argue that step-level cr…
+  <sub>💡 we argue | arXiv · 今天</sub>
 
-- **[Real-Time Computer Use Agents with Asymmetric Self-Play](https://arxiv.org/abs/2612.41976)**
-  Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent…
-  <sub>🔥 23 | HF Papers · 5 天前</sub>
-
-- **[Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](https://arxiv.org/abs/2612.45238)**
-  Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling.…
-  <sub>arXiv · 昨天</sub>
-
-- **[What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators](https://arxiv.org/abs/2612.45686)**
-  A preempted LLM post-training job can wait minutes for GPUs while another pool has capacity. A checkpoint may load on available hardware even if the learner cannot tell which save…
-  <sub>💡 想法型 | arXiv · 昨天</sub>
-
-- **[Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning](https://arxiv.org/abs/2612.46050)**
-  Test-time reinforcement learning aims to adapt large language models on unlabeled queries using only self-generated reasoning trajectories. This setting is attractive when ground-…
+- **[PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents](https://arxiv.org/abs/2612.48089)**
+  Large vision-language models (LVLMs) perform well on long-horizon GUI tasks, but their high inference costs make small VLMs (SVLMs) attractive for cost-effective local deployment…
   <sub>arXiv · 今天</sub>
 
 
@@ -189,7 +202,7 @@
 <summary>📡 源状态与运行信息</summary>
 
 
-**入选来源分布**：arXiv 19, HF Papers 8
+**入选来源分布**：arXiv 15, HF Papers 13
 
 
 **本轮出问题的源**（不影响其他源）：
